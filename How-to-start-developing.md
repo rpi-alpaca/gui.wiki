@@ -1,0 +1,1 @@
+We use Electron.js, TypeScript, and Block.ly in order to build our app. And in order to interface with the engine, we also use Emscripten.
